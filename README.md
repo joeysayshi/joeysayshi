@@ -8,9 +8,9 @@
 ## Now boarding
 
 <p align="center">
-  <a href="https://joeysayshi.github.io/joey-apps/life-dashboard/"><img src="assets/life.svg" width="49%" alt="Life Dashboard"></a>
-  <a href="https://joeysayshi.github.io/joey-apps/aerofare/"><img src="assets/aerofare.svg" width="49%" alt="Aerofare"></a>
-  <a href="https://joeysayshi.github.io/joey-apps/one-more-floor/"><img src="assets/floor.svg" width="49%" alt="One More Floor"></a>
+  <a href="https://joeysbarmitzvah.com/life-dashboard/"><img src="assets/life.svg" width="49%" alt="Life Dashboard"></a>
+  <a href="https://joeysbarmitzvah.com/aerofare/"><img src="assets/aerofare.svg" width="49%" alt="Aerofare"></a>
+  <a href="https://joeysbarmitzvah.com/one-more-floor/"><img src="assets/floor.svg" width="49%" alt="One More Floor"></a>
   <a href="https://joeysayshi.github.io/joey-apps/rigged-arcade/"><img src="assets/arcade.svg" width="49%" alt="Rigged Arcade"></a>
   <a href="https://joeysayshi.github.io/joey-apps/bens-places/"><img src="assets/places.svg" width="49%" alt="Ben&#x27;s Places"></a>
   <a href="https://github.com/joeysayshi/geoguesser"><img src="assets/geo.svg" width="49%" alt="GeoGuesser"></a>
